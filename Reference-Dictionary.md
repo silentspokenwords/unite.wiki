@@ -33,6 +33,7 @@ https://www.moedict.tw/三昧
 
 **Powerful**
 >全權的
+
 **Giver**
 >施恩者
 
