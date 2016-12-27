@@ -32,7 +32,7 @@ https://www.moedict.tw/三昧
 >偉大的
 
 **Powerful**
-
+>全權的
 **Giver**
 >施恩者
 
@@ -44,5 +44,4 @@ https://www.moedict.tw/三昧
 
 **Compassionate**
 >慈悲憐憫的 悲憫的
-
 
