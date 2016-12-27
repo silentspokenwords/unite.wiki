@@ -46,3 +46,5 @@ https://www.moedict.tw/三昧
 **Compassionate**
 >慈悲憐憫的 悲憫的
 
+**the Mighty and the Powerful**
+>大能大權的
