@@ -37,13 +37,12 @@ https://www.moedict.tw/三昧
 >施恩者
 
 **Bountiful**
->博施濟眾的
+>博施濟眾的 布德施惠的
 
 **All-Loving**
 >無所不愛的 滿是慈愛的 
 
 **Compassionate**
 >慈悲憐憫的 悲憫的
-
 
 
