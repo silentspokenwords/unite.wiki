@@ -29,7 +29,7 @@ https://www.moedict.tw/三昧
 《紅樓夢·第四八回》：「既是這樣，也不用看詩。會心處不在多。聽你說了兩句，可知三昧你已得了。」
 
 **Mighty**
->無所不能的 全能的 偉大的 大能的
+>無所不能的 全能的 大能的
 
 **Powerful**
 >全權的
@@ -41,10 +41,13 @@ https://www.moedict.tw/三昧
 >博施濟眾的 布德施惠的
 
 **All-Loving**
->無所不愛的 滿是慈愛的 
+>無所不愛的 滿是慈愛的 最為慈愛的
 
 **Compassionate**
 >慈悲憐憫的 悲憫的
 
 **the Mighty and the Powerful**
->大能大權的
+>大能大權的 全能與全權的
+
+**great**
+偉大的 
